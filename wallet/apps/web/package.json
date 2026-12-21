@@ -1,0 +1,47 @@
+{
+  "name": "@livt-wallet/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "playwright test",
+    "test:e2e:payment": "node e2e/payment/support/run-payment-e2e.mjs",
+    "test:e2e:payment:headed": "node e2e/payment/support/run-payment-e2e.mjs --headed",
+    "test:e2e:payment:ui": "node e2e/payment/support/run-payment-e2e.mjs --ui",
+    "test:e2e:payment:edge-review": "node e2e/payment/support/run-payment-e2e.mjs --edge-review",
+    "review:kairos-live": "node e2e/payment/support/run-live-kairos-review.mjs",
+    "review:kairos-fee-delegated-live": "node e2e/payment/support/run-live-kairos-review.mjs --fee-delegated",
+    "build": "tsc -b && vite build"
+  },
+  "dependencies": {
+    "@kaiachain/viem-ext": "2.1.0",
+    "@scure/bip39": "^1.6.0",
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "viem": "latest",
+    "zod": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "globals": "latest",
+    "happy-dom": "^20.10.6",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}

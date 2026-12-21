@@ -1,0 +1,21 @@
+{
+  "name": "livt-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.13.1",
+  "scripts": {
+    "dev": "corepack pnpm --filter @livt-wallet/web dev",
+    "lint": "corepack pnpm --filter @livt-wallet/web lint",
+    "typecheck": "corepack pnpm --filter @livt-wallet/web typecheck",
+    "test": "corepack pnpm --filter @livt-wallet/web test",
+    "test:integration": "corepack pnpm --filter @livt-wallet/web test:integration",
+    "test:e2e": "corepack pnpm --filter @livt-wallet/web test:e2e",
+    "test:e2e:payment": "corepack pnpm --filter @livt-wallet/web test:e2e:payment",
+    "test:e2e:payment:headed": "corepack pnpm --filter @livt-wallet/web test:e2e:payment:headed",
+    "test:e2e:payment:ui": "corepack pnpm --filter @livt-wallet/web test:e2e:payment:ui",
+    "test:e2e:payment:edge-review": "corepack pnpm --filter @livt-wallet/web test:e2e:payment:edge-review",
+    "review:kairos-live": "corepack pnpm --filter @livt-wallet/web review:kairos-live",
+    "review:kairos-fee-delegated-live": "corepack pnpm --filter @livt-wallet/web review:kairos-fee-delegated-live",
+    "build": "corepack pnpm --filter @livt-wallet/web build"
+  }
+}
